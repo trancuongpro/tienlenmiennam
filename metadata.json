@@ -1,0 +1,6 @@
+{
+  "name": "Tiến Lên Miền Nam",
+  "description": "Game Đánh Bài Tiến Lên Miền Nam Truyền Thống Giao Diện Casino 3D Với 3 Bot Thông Minh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
